@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.egg-info/
+*.egg
+.DS_Store
+.ipynb_checkpoints/
+*.swp
+*.swo
+*~
+.idea/
